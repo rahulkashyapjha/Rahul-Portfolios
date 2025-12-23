@@ -1,0 +1,15 @@
+PLACEHOLDER: resume.pdf
+
+This file should be replaced with Rahul Kumar Jha's actual resume PDF file.
+
+The resume should include:
+- Professional summary
+- Skills and expertise
+- Work experience
+- Education details
+- Certifications
+- Projects and achievements
+- Contact information
+
+File name: resume.pdf
+Location: root directory of the portfolio
